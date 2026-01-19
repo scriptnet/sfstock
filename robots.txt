@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sfstock.gvperu.com/sitemap.xml

@@ -1,0 +1,9 @@
+
+ recomendación: Google Search Console
+Una vez que subas los archivos al dominio sfstock.gvperu.com, te recomiendo entrar a Google Search Console y enviar tu URL. Esto acelerará que aparezcas en los resultados de búsqueda.
+
+
+npm run build
+
+Facebook Sharing Debugger: https://developers.facebook.com/tools/debug/ (Esto también limpia la "caché" de Facebook si decides cambiar la imagen luego).
+LinkedIn Post Inspector: https://www.linkedin.com/post-inspector/
